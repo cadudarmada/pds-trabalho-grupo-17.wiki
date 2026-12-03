@@ -1,4 +1,4 @@
-# Páginas — Plataforma de Registro e Compartilhamento de Leituras
+# Páginas: Plataforma de Registro e Compartilhamento de Leituras
 
 <p align="center">
   <img src="imagens/logo.svg" alt="Logo Páginas" width="220" />
